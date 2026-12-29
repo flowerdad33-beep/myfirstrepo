@@ -11,5 +11,21 @@
     "category": "coding",
     "source": "ezerai",
     "verified": true
+  },
+  {
+    "id": "n17985034871756437",
+    "text": "# NOV1 마케팅 - Purple Cow README\n# NOV1 | Purple Cow 마케팅 지식팩\n\n- 버전: 1.0.0\n- 작성: 2026-12-28\n- 언어: ko-KR\n- 목적: NOV1의 제품 기획, 콘텐츠 제작, 시장 검증에 사용할 재사용 가능한 AI 지식 모듈\n\n## 이 지식팩의 범위\n\n세스 고딘의 《보랏빛 소가 온다》(Purple Cow)가 강조하는 제품의 차별화와 자발적 확산이라는 중심 사상을 토대로 작성한 NOV1 자체 실무 프레임워크다. 출판사 공개 소개를 확인했으며 책 전문이나 페이지별 내용을 참고하지 않았다. 원문, 장별 요약, 공식 평가표가 아니다. 세부 체크리스트와 예시는 별도로 설계했다.\n\n## 파일 안내\n\n| 파일 | AI가 이용하는 목적 |\n|---|---|\n| [core-concepts.md](core-concepts.md) | 기본 개념과 적용 범위 |\n| [marketing-rules.md](marketing-rules.md) | 행동 및 판단 규칙 |\n| [evaluation-framework.md](evaluation-framework.md) | 제품 아이디어 평가, 증거 확인 |\n| [execution-workflow.md](execution-workflow.md) | 검증과 개선 절차 |\n| [prompts.md](prompts.md) | 바로 복사할 수 있는 업무 프롬프트 |\n| [application-cases.md](application-cases.md) | NOV1의 가상 적용 사례 |\n| [sources.md](sources.md) | 출처 및 수정 기록 |\n\n## AI 연결 방법\n\nCodex 또는 Antigravity에서 이 폴더를 열고 다음 지시를 입력한다.\n\n> README.md와 연결된 모든 Markdown 파일을 읽어라. NOV1의 마케팅 전략 보조자로 행동하라. 내 제품 및 시장 정보가 부족하면 가정과 확인 질문을 명시하라. 원칙과 실제 증거를 구분하고, 실행 전에 비용 및 외부 공개 승인을 요청하라. 평가 및 실험 기록은 별도 프로젝트 문서에 남겨라.\n\nChatGPT 프로젝트에 사용할 경우 8개 파일을 프로젝트의 참고자료로 추가하고 위 지시를 프로젝트 지침으로 설정한다. 파일이 첨부되더라도 모든 답변에 모든 문서가 자동 적용된다는 보장은 없으므로 테스트 질문으로 확인한다.\n\n## GitHub에 보관하기\n\n1. GitHub에서 새 비공개 저장소 NOV1-Knowledge를 생성한다.\n2. GitHub Desktop에서 저장소를 PC에 복제(Clone)한다.\n3. 압축을 푼 뒤 knowledge 폴더를 해당 저장소 안에 복사한다.\n4. 변경 내용 확인 후 커밋 메시지를 작성한다: Add Purple Cow marketing knowledge pack v1.0.0\n5. Commit 후 Push origin을 누르고 GitHub에서 폴더가 보이는지 확인한다.\n\n이미 같은 경로에 파일이 있다면 덮어쓰기 전에 비교한다. GitHub에는 비밀번호, API 키, 고객 개인정보, 책 전문을 넣지 않는다. 이 패키지는 GitHub에 연결하거나 업로드한 상태가 아니다.\n\n## 테스트\n\nAI에 \"50~70대 초보자를 위한 AI 활용 교육 서비스를 평가하고, 검증되지 않은 부분은 미확인으로 표기해 줘\"라고 요청한다. 좋은 응답은 고객군·차별점·자료 부족·평가·저비용 실험·승인 필요사항을 구분한다.\n\n## 관리 원칙\n\n원본 지식팩과 프로젝트별 실험 로그를 구분한다. 실제 데이터는 검증된 내용만 기록하고, 수정 시 sources.md에 변경 날짜와 근거를 남긴다.",
+    "tags": [
+      "nov1",
+      "github",
+      "purple",
+      "cow",
+      "마케팅",
+      "제품"
+    ],
+    "ts": 1798503487183,
+    "category": "coding",
+    "source": "ezerai",
+    "verified": true
   }
 ]
